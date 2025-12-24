@@ -1,51 +1,46 @@
-# Pi Explorer
 
-A block explorer for the [Pi Blockchain](https://minepi.com) based on Chris Hatch' repository.
+# -ibaim
 
-To use it, visit the Pi App [pi://blockchain.pi](pi://blockchain.pi) on the [Pi Browser](https://developers.minepi.com) or visit https://minepi.com/blockexplorer
+Deskripsi singkat
+- -ibaim adalah repositori placeholder untuk memulai proyek Anda. Gunakan README ini sebagai template dan sesuaikan isi sesuai tujuan proyek.
 
+Fitur
+- Ringkasan fitur/tujuan singkat proyek.
+- Contoh: dokumentasi, skrip build sederhana, template CI.
 
-## Exploring Private / Local Development Networks<a name="private-networks"></a>
+Status
+- Status: awal / inisialisasi
+- Bahasa utama: (sesuaikan)
 
-It connects to a local horizon instance at http://localhost:8000 by default. If you are running a local private network for development this is quite handy for browsing your changes to the ledger.
+Instalasi
+1. Clone repository:
+   git clone https://github.com/HAERUL29/-ibaim.git
+2. Masuk ke direktori:
+   cd -ibaim
+3. Ikuti instruksi spesifik bahasa/ruang lingkup proyek (lihat bagian Usage atau CONTRIBUTING).
 
-Alternatively you can run locally connecting to the testnet or public network horizon instances. To do this define these aliases to localhost:
+Contoh penggunaan
+- Jalankan perintah contoh di sini (ganti sesuai stack):
+  - Node: `npm install` lalu `npm start`
+  - Python: `python -m venv venv && source venv/bin/activate && pip install -r requirements.txt`
 
-```
-127.0.1.1  testnet.local     # for steexp use testnet horizon
-127.0.1.1  publicnet.local   # for steexp use mainnet horizon
-```
+Struktur direktori (contoh)
+- src/        - kode sumber
+- tests/      - unit/integration tests
+- .github/    - workflow CI/CD
 
-Navigate to http://testnet.local:3000 or http://publicnet.local:3000 to select the network your interesting in exploring.
+Contributing
+1. Fork repository ini.
+2. Buat branch fitur: `git checkout -b feature/nama-fitur`
+3. Commit perubahan: `git commit -m "Tambah fitur: ..."`
+4. Push ke fork dan buat Pull Request.
 
-## Development
+License
+This project is licensed under the MIT License - lihat file LICENSE untuk detail.
 
-See the section [Exploring Private / Local Development Networks](#private-networks) for connecting to different backend networks. By default steexp will look for a local instance of horizon.
+Kontak
+- Pemilik: HAERUL29
+- URL repo: https://github.com/HAERUL29/-ibaim
 
-Start:
-
-```
-npm i && npm start
-```
-
-Test:
-
-```
-npm i && npm test
-```
-
-Build:
-
-```
-npm i && npm run build
-```
-
-## Languages
-
-Use the language selector in the top right corner to change the language.
-
-Translation files are here:
-https://github.com/pi-apps/pi-explorer/tree/master/src/languages
-
-Submit pull requests with new languages or languages fixes if you like.
-
+---
+README skeleton dibuat untuk memudahkan memulai; silakan 
